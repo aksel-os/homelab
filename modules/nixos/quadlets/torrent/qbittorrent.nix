@@ -37,7 +37,7 @@ in
 
       volumes = [
         "/var/lib/qbittorrent/config:/config"
-        "/mnt/nas/torrents:/data/torrents"
+        "/mnt/nas:/data"
       ];
     };
 
